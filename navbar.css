@@ -1,0 +1,73 @@
+body { margin: 0; }
+.navbar *{ box-sizing: border-box; }
+.navbar {
+font-family: Arial, sans-serif;
+box-sizing: border-box;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 15px 40px;
+background-color: #cbb897;
+border-bottom: 1px solid #b8a382;
+}
+.logo{
+    font-size: 20px;
+    font-weight: bold;
+}
+.nav-links a {
+    text-decoration: none;
+    color: #3a3228;
+    margin-left: 20px;
+}
+.nav-links a:hover {
+    color: #6b3a1f;
+}
+.nav-links a.active {
+    color: #6b3a1f;
+    font-weight: bold;
+}
+
+/* Shared layout refinements; existing color values are preserved. */
+:root { --page-width: 1160px; }
+html { scroll-behavior: smooth; }
+body { line-height: 1.6; }
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    min-height: 68px;
+    gap: 24px;
+    width: 100%;
+    padding: 14px clamp(16px, 2vw, 32px);
+}
+.logo { letter-spacing: .02em; white-space: nowrap; }
+.nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; }
+.nav-links a { margin: 0; padding: 7px 2px; transition: color .2s ease; }
+.nav-links a:focus-visible, button:focus-visible, a:focus-visible,
+input:focus-visible, select:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+@media (max-width: 760px) {
+    .navbar { position: relative; flex-direction: column; align-items: flex-start; padding: 14px 20px; gap: 8px; }
+    .nav-links { gap: 4px 16px; }
+}
+@media (max-width: 420px) {
+    .nav-links { gap: 2px 12px; }
+    .nav-links a { font-size: 14px; }
+}
+
+/* Era pages share a readable article measure and fluid feature image. */
+body:has(.navbar) > center {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 40px 24px 28px;
+}
+body:has(.navbar) > center h1 { max-width: 900px; margin: 0 auto 12px; font-size: clamp(28px, 4vw, 42px); line-height: 1.15; }
+body:has(.navbar) > center h3 { margin: 0 auto 24px; font-weight: 400; }
+body:has(.navbar) > center img { display: block; width: min(100%, 760px); height: clamp(220px, 44vw, 430px); object-fit: cover; border-radius: 16px; border: 1px solid #b8a382; box-shadow: 0 12px 30px rgba(58, 50, 40, .18); }
+body:has(.navbar) > hr { max-width: 1120px; margin: 18px auto; border: 0; border-top: 1px solid #b8a382; }
+body:has(.navbar) > h2, body:has(.navbar) > h3, body:has(.navbar) > p { display: block; max-width: 820px; margin-left: auto; margin-right: auto; padding-left: 24px; padding-right: 24px; }
+body:has(.navbar) > h2 { margin-top: 30px; margin-bottom: 8px; font-size: 25px; }
+body:has(.navbar) > h3 { margin-top: 20px; margin-bottom: 4px; font-size: 18px; }
+body:has(.navbar) > p { line-height: 1.8; }
+body:has(.navbar) > a:has(button) { display: block; width: fit-content; margin: 28px auto; text-decoration: none; }
+body:has(.navbar) > a button { padding: 11px 26px; border: 0; border-radius: 8px; background: #7b7265; color: #f5f0e8; font: inherit; cursor: pointer; }
+body:has(.navbar) > center:last-of-type { padding-top: 12px; padding-bottom: 24px; font-size: 14px; }

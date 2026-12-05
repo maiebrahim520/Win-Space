@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Sign In</title>
+    <style>
+    body {
+        display: grid;
+        place-items: center;
+        padding: 28px 16px;
+        font-family: Arial, Helvetica, sans-serif;
+        background-image:url(../media/Computer.jpg/project.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        min-height: 100vh;
+        background-position: center;
+        background-attachment: fixed;
+        margin: 0;
+        color:#3a3228;
+    }
+    .login-box{
+            width: min(100%, 390px);
+             background-color:rgba(203, 184, 151, 0.8);
+             backdrop-filter: blur(7px);
+             padding: clamp(24px, 5vw, 38px);
+             border-radius:24px;
+             border: 1px solid #b8a382;
+             box-shadow: 0 18px 48px rgba(58, 50, 40, .22);
+             box-sizing: border-box;
+             text-align: center;
+       
+    }
+    
+    .login-box, .login-box * { box-sizing: border-box; }
+    .login-box form { width: 100%; }
+    .login-box h2 { margin-bottom: 22px; }
+    .login-box label { display: block; text-align: left; margin: 12px 0 5px; width: 100%; }
+    .login-box input { display: block; width: 100%; margin: 0; padding: 12px 14px; border: 1px solid #b8a382; border-radius: 9px; background: #f5f0e8; color: #3a3228; font: inherit; }
+    .password-help { display: block; width: fit-content; margin: 8px 0 0 auto; font-size: 14px; }
+    .login-box button { display: block; width: 100%; margin: 12px 0 16px; padding: 12px; border: 0; border-radius: 9px; background: #7b7265; color: #f5f0e8; font: inherit; cursor: pointer; }
+    .login-box a { color: #3a3228; }
+    </style>
+</head>
+<body>
+   <div class="login-box">
+    <form action="home.html">
+        <h2> Welcome Back</h2>
+
+    <label for="a"> Email</label>
+    <input id="a" type="email" required>
+    <label for="b">Password</label>
+    <input id="b" type="password" required>
+    <a class="password-help" href="#">Forgot password?</a>
+    <button type="submit">Sign In </button>
+    <p>Don't have an account? <a href="register.html">Register</a></p>
+    </form>
+</div>
+</body>
+</html>
