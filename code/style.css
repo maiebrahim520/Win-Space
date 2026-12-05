@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #d8c7a9;
+    color: #3a3228;
+}
+.about-section {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 0 20px;
+
+    text-align: center;
+     }
+     .about-section img{
+        width: 100%;
+        max-width: 650px;
+        height: auto;
+        border-radius: 12px;
+        margin-bottom: 25px;
+        border: 1px solid #b8a382;
+     }
+     .about-section h1 {
+        font-size: 32px;
+        margin-bottom: 15px;
+        color: #3a3228;
+     }
+     .about-section p {
+        font-size: 17px;
+        line-height: 1.7;
+        max-width: 700px;
+        margin: 0 auto;
+     }
+     .about-section img {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        box-shadow: 0 8px 24px rgba(58, 50, 40, 0.14);
+         }
+         .about-section img:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(58, 50, 40, 0.22);
+         }
+       .team-section {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.team-section h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #3a3228;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.team-card {
+  background-color: #cbb897;
+  border: 1px solid #b8a382;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(58, 50, 40, 0.14);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(58, 50, 40, 0.22);
+}
+
+.team-avatar {
+  width: 85px;
+  height: 85px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 50%;
+  border: 2px solid #7b7265;
+  margin-bottom: 12px;
+}
+
+.team-card h3 {
+  font-size: 19px;
+  margin-bottom: 8px;
+  color: #3a3228;
+}
+
+.team-bio {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #3a3228;
+  margin-bottom: 14px;
+}
+
+.social-link {
+  display: inline-block;
+  text-decoration: none;
+  color: #3a3228;
+  font-weight: bold;
+  font-size: 14px;
+  border-bottom: 1px solid #7b7265;
+  padding-bottom: 2px;
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.social-link:hover {
+  color: #7b7265;
+  border-color: #3a3228;
+}
+
+@media (max-width: 850px) {
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Shared content rhythm and responsive cards. */
+.about-section { margin: clamp(30px, 6vw, 64px) auto; }
+.about-section img { display: block; margin: 0 auto 28px; }
+.about-section h1 { line-height: 1.2; }
+.team-section { margin: clamp(40px, 7vw, 76px) auto; }
+.team-grid { grid-template-columns: repeat(4, 1fr); }
+.team-card { display: flex; flex-direction: column; align-items: center; }
+.team-bio { flex: 1; }

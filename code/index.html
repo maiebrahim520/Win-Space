@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome - Win Space</title>
+    <link rel="stylesheet" href="navbar.css">
+    <style>
+        body { display: grid; place-items: center; min-height: 100vh; padding: 24px; background-position: center; background-attachment: fixed; }
+        blockquote { width: min(100%, 760px); margin: 24px; padding: clamp(26px, 6vw, 58px); border: 1px solid #b8a382; border-radius: 22px; background: rgba(203, 184, 151, .84); backdrop-filter: blur(5px); box-shadow: 0 18px 48px rgba(58, 50, 40, .22); text-align: center; }
+        blockquote h1 { font-size: clamp(30px, 5vw, 48px); line-height: 1.12; margin-bottom: 18px; }
+        blockquote p { line-height: 1.8; margin-bottom: 24px; }
+        blockquote br { display: none; }
+        blockquote form { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+        blockquote button { padding: 12px 24px; border: 0; border-radius: 9px; background: #7b7265; color: #f5f0e8; font: inherit; cursor: pointer; }
+    </style>
+</head>
+<body style="
+       background-image:url('../media/TH/Welcome.jpg');
+       background-size:cover;
+       background-repeat: no-repeat;
+       color:#3a3228;">
+    <blockquote>
+        <h1> Welcome To Our Website</h1>
+        <p>  Our website explores the evolution of computing across eras,from 1930:2026.<br>The idea for our project grew out of our study of the history of computing,as we<br> Sought to bridge our theoretical  coursework with practical implementation<br> That benefits both us and our peers.
+        </p>
+        <form action="home.html">
+            <button type="submit">Home</button>
+        </form>
+    </blockquote>
+</body>
+</html>
